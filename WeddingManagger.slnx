@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WeddingManagger.API/WeddingManagger.API.csproj" />
+  <Project Path="WeddingManagger.Application/WeddingManagger.Application.csproj" />
+  <Project Path="WeddingManagger.Domain/WeddingManagger.Domain.csproj" />
+  <Project Path="WeddingManagger.Infrastructure/WeddingManagger.Infrastructure.csproj" />
+</Solution>
